@@ -1,0 +1,13 @@
+Примеры запуска и ожидаемое поведение:
+
+1) Анализ agile-кандидата:
+   dotnet run -- analyze --input sample-projects/project_agile_candidate.json
+   Ожидается: рекомендует Agile (возможно Scrum), CMMI уровень 1-2.
+
+2) Малый проект:
+   dotnet run -- analyze --input sample-projects/project_small.json
+   Ожидается: Agile, низкий CMMI.
+
+3) Высокий риск / embedded:
+   dotnet run -- analyze --input sample-projects/project_high_risk.json
+   Ожидается: Spiral и/или Waterfall, CMMI ≥3.

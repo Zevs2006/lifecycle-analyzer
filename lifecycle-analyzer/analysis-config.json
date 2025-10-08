@@ -1,0 +1,8 @@
+{
+  "factors": {
+    "teamSize": 0.3,
+    "budget": 0.2,
+    "timeline": 0.2,
+    "complexity": 0.3
+  }
+}

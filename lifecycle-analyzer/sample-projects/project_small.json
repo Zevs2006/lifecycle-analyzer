@@ -1,0 +1,9 @@
+{
+  "teamSize": 2,
+  "budget": 5000,
+  "timelineDays": 30,
+  "requirementsComplexity": "low",
+  "hasDocumentation": false,
+  "productType": "business",
+  "notes": "\u041c\u0438\u043d\u0438\u043c\u0430\u043b\u044c\u043d\u044b\u0439 \u043f\u0440\u043e\u0435\u043a\u0442"
+}
